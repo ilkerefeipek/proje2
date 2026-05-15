@@ -1,0 +1,26 @@
+# SQL Server backup / data files
+*.bak
+*.mdf
+*.ldf
+*.bacpac
+
+# SSMS / Visual Studio generated
+*.suo
+*.user
+*.sln.docstates
+.vs/
+bin/
+obj/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
